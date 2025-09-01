@@ -1,0 +1,23 @@
+.hello{
+    width: 310px;
+    height: 120px;
+    padding: 20px;
+    margin:100px auto;
+    background-color:white;
+    border: 2px solid rgba(82, 171,86, 1); ;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+
+
+.hello h2{
+ color: rgba(82, 171,86, 1);
+ font-family:Arial, Helvetica, sans-serif;
+}
+.hello p{
+    text-decoration: underline;
+     font-family:Arial, Helvetica, sans-serif;
+
+}
